@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+@font-face {
+  font-family: "Foco-regular";
+  src: url("../fonts/Foco-regular/FOCO.TTF") format("ttf"), url("../fonts/Foco-regular/FOCO.eot format") format("eot"), url("../fonts/Foco-regular/FOCO.svg") format("svg"), url("../fonts/Foco-regular/FOCO.woff") format("woff"), url("../fonts/Foco-regular/FOCO.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Foco-bold";
+  src: url("../fonts/foco-bold/FOCOBOLD.TTF") format("ttf"), url("../fonts/foco-bold/FOCOBOLD.otf") format("otf"), url("../fonts/foco-bold/FOCOBOLD.eot") format("eot"), url("../fonts/foco-bold/FOCOBOLD.svg") format("svg"), url("../fonts/foco-bold/FOCOBOLD.woff") format("woff"), url("../fonts/foco-bold/FOCOBOLD.woff2") format("woff2");
+}
+:root {
+  --color-primary: #006655;
+  --color-secondary: #051b24;
+  --color-text: #051b24;
+  --color-white: #ffffff;
+  --color-black: #000;
+  --color-heading: #202d3b;
+  --color-sub-title: #00b098;
+  --color-pri-accent: #00b098;
+  --color-sec-accent: #00b098;
+  --color-haeder: #243339;
+  --color-f-border: #cbcbcb;
+  --color-f-input: #2f1313;
+}
+
+.conditions-row {
+  padding-top: 277px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 120px;
+}
+a.thermo {
+  color: #000;
+  font-weight: 500;
+}
+a.thermo:hover {
+  color: #e47736;
+}
+.conditions {
+  /* background: url(../images/Group\ 1.svg) no-repeat right 0 top 496px; */
+  position: relative;
+}
+.conditions::after {
+  content: "";
+  background: url(../images/Group\ 1.svg) no-repeat;
+  background-position: center;
+  position: absolute;
+  background-size: contain;
+  top: 438px;
+  right: -57px;
+  height: 835px;
+  width: 588px;
+  opacity: 0.3;
+  z-index: -1;
+}
+
+.conditions-img img {
+  height: 100%;
+  width: 619px;
+}
+
+.conditions-img {
+  /* float: right; */
+  margin-right: 55px;
+  align-items: end;
+}
+
+.conditions-img {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+.cond-left-h h2::after {
+  content: "";
+  background-color: var(--color-primary);
+  top: 8px;
+  height: 2px;
+  left: 0;
+  top: 70px;
+  width: 240px;
+  position: absolute;
+}
+
+.cond-left-main {
+  padding-left: 100px;
+  padding-right: 60px;
+}
+
+.conditions-list ul li {
+  list-style: disc;
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 26px;
+  margin-bottom: 10px;
+  color: var(--color-text);
+}
+
+.conditions-list ul {
+  padding-left: 20px;
+  margin-top: 40px;
+}
+
+@media only screen and (max-width: 1120px) {
+  .cond-left-main {
+    padding-left: 60px;
+    padding-right: 40px;
+  }
+
+  .conditions {
+    background: url(../images/service-bg-vec.png) no-repeat right 0 top 380px;
+  }
+
+  .conditions-img {
+    display: flex;
+    flex-direction: column;
+    gap: 160px;
+  }
+
+  .conditions-img {
+    /* float: right; */
+    margin-right: 30px;
+    align-items: end;
+  }
+
+  .conditions-img img {
+    height: 100%;
+    width: 458px;
+  }
+}
+
+@media only screen and (max-width: 1020px) {
+  .conditions-img {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .cond-left-main {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .conditions-row {
+    padding-top: 150px;
+    padding-bottom: 50px;
+  }
+  .cond-left-main {
+    padding-left: 0px;
+  }
+  .conditions-img img {
+    height: 100%;
+    width: 100%;
+    padding: 0px;
+  }
+
+  .conditions-row {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 40px;
+  }
+  .cond-left-h h2::after {
+    top: 50px;
+  }
+
+  .conditions-img {
+    /* float: right; */
+    margin-right: 0px;
+    align-items: end;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .first-img {
+    display: none;
+  }
+}
+
+@media only screen and (max-width: 320px) {
+  .conditions-row {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 30px;
+  }
+
+  .conditions-img img {
+    height: 100%;
+    width: 100%;
+    padding: 0px 20px;
+  }
+
+  .cond-left-main {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .cond-left-h h2 {
+    font-size: 35px;
+  }
+
+  .conditions-list ul {
+    padding-left: 10px;
+    margin-top: 40px;
+  }
+
+  .cond-left-h h2::after {
+    content: "";
+    background-color: #e47736;
+    top: 8px;
+    height: 2px;
+    left: 0;
+    top: 65px;
+    width: 225px;
+    position: absolute;
+  }
+}

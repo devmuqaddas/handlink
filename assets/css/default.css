@@ -1,0 +1,647 @@
+/* CH logostics */
+
+/*** 
+
+====================================================================
+CSS FILE IMPORT
+====================================================================
+
+ ***/
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css");
+@import url("../css/bootstrap.css");
+@import url("../css/bootstrap.min.css");
+@import url("../css/owl.carousel.min.css");
+@import url("../css/owl.theme.default.min.css");
+@import url("../css/header.css");
+@import url("../css/footer.css");
+@import url("../css/home.css");
+@import url("../css/contact-us.css");
+@import url("../css/conditions.css");
+@import url("../css/services.css");
+
+/*** 
+
+====================================================================
+font-family
+====================================================================
+
+ ***/
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+@font-face {
+  font-family: "Foco-regular";
+  src: url("../fonts/Foco-regular/FOCO.TTF") format("ttf"), url("../fonts/Foco-regular/FOCO.eot format") format("eot"), url("../fonts/Foco-regular/FOCO.svg") format("svg"), url("../fonts/Foco-regular/FOCO.woff") format("woff"), url("../fonts/Foco-regular/FOCO.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Foco-bold";
+  src: url("../fonts/foco-bold/FOCOBOLD.TTF") format("ttf"), url("../fonts/foco-bold/FOCOBOLD.otf") format("otf"), url("../fonts/foco-bold/FOCOBOLD.eot") format("eot"), url("../fonts/foco-bold/FOCOBOLD.svg") format("svg"), url("../fonts/foco-bold/FOCOBOLD.woff") format("woff"), url("../fonts/foco-bold/FOCOBOLD.woff2") format("woff2");
+}
+
+/*** 
+
+====================================================================
+	Reset
+====================================================================
+
+ ***/
+
+* {
+  margin: 0px;
+  padding: 0px;
+  border: none;
+  outline: none;
+}
+
+/*** 
+
+====================================================================
+	Global Settings
+====================================================================
+
+ ***/
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  color: var(--color-text);
+  line-height: 28px;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-font-smoothing: antialiased;
+}
+.scroll-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  cursor: pointer;
+  display: none;
+  z-index: 9999;
+
+  background-color: rgba(0, 0, 0, 0.3);
+
+  text-align: center;
+  border-radius: 0.3rem;
+  color: #fff !important;
+  line-height: 50px;
+  height: 50px;
+  width: 50px;
+}
+.scroll-to-top.show {
+  display: block;
+}
+:root {
+  --color-primary: #006655;
+  --color-secondary: #051b24;
+  --color-text: #051b24;
+  --color-white: #ffffff;
+  --color-black: #000;
+  --color-heading: #202d3b;
+  --color-sub-title: #00B098;
+  --color-pri-accent: #00B098;
+  --color-sec-accent: #00B098;
+  --color-haeder: #243339;
+  --color-f-border: #cbcbcb;
+  --color-f-input: #2f1313;
+}
+
+a {
+  font-family: "Roboto", sans-serif;
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
+  color: var(--color-white);
+  -moz-transition: all 0.3s ease;
+  -webkit-transition: all 0.3s ease;
+  -ms-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+
+a:hover,
+a:focus,
+a:visited,
+a:active,
+button:active,
+button:focus {
+  color: var(--color-white);
+  text-decoration: none;
+  outline: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Foco", sans-serif;
+  position: relative;
+  margin: 0 0 15px;
+  color: var(--color-heading);
+  background: none;
+}
+h2 {
+  font-size: 50px;
+  line-height: 63px;
+}
+h3 {
+  font-size: 30px;
+  line-height: 32px;
+}
+h4 {
+  font-size: 24px;
+  line-height: 28px;
+}
+input,
+button,
+select,
+textarea {
+  font-family: "Roboto", sans-serif;
+}
+
+textarea {
+  overflow: hidden;
+  resize: none;
+}
+
+p {
+  position: relative;
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  line-height: 26px;
+  font-weight: 300;
+  font-size: 18px;
+}
+
+.strike-through {
+  text-decoration: line-through;
+}
+
+.auto-container {
+  position: static;
+  max-width: 1780px;
+  padding: 0px 2.5rem;
+  margin: 0 auto;
+}
+
+.page-wrapper {
+  position: relative;
+  margin: 0 auto;
+  width: 100%;
+  min-width: 300px;
+  overflow: hidden;
+}
+
+ul,
+li {
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+}
+a {
+  color: var(--color-white);
+}
+.theme-btn a,
+.theme-btn span {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  padding: 13px 22px;
+  color: var(--color-white);
+  background-color: var(--color-primary);
+  -moz-transition: all 0.3s ease;
+  -webkit-transition: all 0.3s ease;
+  -ms-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+.theme-btn a:hover,
+.theme-btn span:hover {
+  background-color: var(--color-sec-accent);
+  color: var(--color-white);
+}
+.theme-btn span {
+  background-color: var(--color-sec-accent);
+  color: var(--color-white);
+}
+.col-service-b:hover .theme-btn span {
+  color: var(--color-white);
+  background-color: var(--color-primary);
+}
+.img-service-over img {
+  width: 100%;
+  height: 537px;
+  object-fit: cover;
+}
+
+img {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+}
+.d-flex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.bg-img {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+html {
+  scroll-behavior: smooth;
+}
+/*** 
+
+====================================================================
+				Default Styling
+====================================================================
+
+***/
+
+table {
+  position: relative;
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 20px;
+  border: 1px solid #010101;
+  font-family: "Open Sans", Arial, sans-serif;
+  border-top: none;
+}
+
+table tr td {
+  border: none;
+  border-bottom: 1px solid #010101;
+  border-right: 1px solid #010101;
+  padding: 10px 15px;
+  line-height: 1.5em;
+  text-align: center;
+  font-size: 18px;
+}
+
+table tr td:last-child {
+  border-right: none;
+}
+
+table tr:last-child td {
+  border-bottom: none;
+}
+
+table tr:hover {
+  background-color: #dddddd;
+}
+
+table th {
+  border: none;
+  border-right: 1px solid #010101;
+  padding: 12px 15px;
+  text-align: center;
+  line-height: 1.5em;
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: capitalize;
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+table th:last-child {
+  border-right: none;
+}
+
+table tr td.scope,
+table tr th.scope {
+  width: 33.333%;
+}
+
+.alignright {
+  float: right;
+  margin: 5px 0 10px 20px;
+}
+.alignleft {
+  float: left;
+  margin: 5px 20px 10px 0;
+}
+.clearfix::after {
+  display: block;
+  clear: both;
+  content: "";
+}
+.wp-caption p.wp-caption-text {
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0;
+  padding: 6px 4px 4px 4px;
+  text-align: center;
+  color: var(--color-text);
+}
+
+ul {
+  margin: 0px 0px 20px 30px;
+}
+
+ul li {
+  list-style-type: none;
+}
+
+ol {
+  margin: 0px 0px 20px 30px;
+}
+
+ol li {
+  list-style-type: decimal;
+}
+
+#counter-add-sign {
+  font-family: "fira-sans";
+  font-size: 51px;
+  font-weight: 700;
+  line-height: 57px;
+  color: var(--color-white);
+  display: inline-block;
+}
+/*** 
+
+====================================================================
+	Default Form Style
+====================================================================
+
+***/
+
+form {
+  position: relative;
+}
+
+form .form-group {
+  position: relative;
+  margin-bottom: 32px;
+}
+
+form .row .form-group {
+  margin-bottom: 30px;
+}
+
+form .form-group .field-label {
+  position: relative;
+  display: block;
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #5b5b5b;
+  line-height: 20px;
+  margin-top: 10px;
+}
+
+form .form-group .field-inner {
+  position: relative;
+  display: block;
+}
+
+form .form-group .alt-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  margin-top: -15px;
+  line-height: 30px;
+  height: 30px;
+  width: 20px;
+  color: #122e3a;
+  text-align: center;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+form input[type="text"],
+form input[type="password"],
+form input[type="Subject"],
+form input[type="email"],
+form input[type="url"],
+form input[type="search"],
+form input[type="tel"],
+form textarea,
+form select {
+  font-family: "Roboto", sans-serif;
+  position: relative;
+  display: block;
+  width: 100%;
+  color: var(--color-f-input) !important;
+  line-height: 27.3px;
+  padding: 4px 10px;
+  height: 46px;
+  font-size: 17px;
+  font-weight: 300;
+  margin: 0px;
+  border: 1px solid var(--color-f-border);
+  transition: all 300ms ease 0s;
+  text-transform: uppercase;
+}
+
+form input[type="file"] {
+  cursor: pointer;
+  height: 44px;
+}
+
+form select {
+  -webkit-appearance: none;
+  -ms-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  cursor: pointer;
+  background: #ffffff url(../images/icon-select.png) right center no-repeat;
+}
+
+form select.styled {
+  background-image: none;
+}
+
+form select option {
+  text-indent: 20px;
+  cursor: pointer;
+}
+
+/* form input[type="text"]:focus,
+form input[type="password"]:focus,
+form input[type="tel"]:focus,
+form input[type="email"]:focus,
+form input[type="search"]:focus,
+
+form select:focus,
+form textarea:focus,
+.form-group .ui-selectmenu-button.ui-button:focus,
+.form-group .ui-selectmenu-button.ui-button:active {
+} */
+
+form textarea {
+  height: 120px;
+  resize: none;
+}
+
+form button,
+form input[type="submit"],
+form .theme-btn {
+  position: relative;
+  display: inline-block;
+  margin: 0;
+}
+
+form .radio-block {
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+  min-width: 280px;
+  margin-right: 10px;
+}
+
+form .radio-block input {
+  position: absolute;
+  left: 0;
+  top: 5px;
+  padding: 0;
+  cursor: pointer;
+}
+
+form .radio-block label {
+  position: relative;
+  display: block;
+  padding-left: 20px;
+  line-height: 24px;
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+form .check-block {
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 30px;
+}
+
+form .check-block input {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  padding: 0;
+  cursor: pointer;
+}
+
+form .check-block label {
+  position: relative;
+  display: block;
+  padding-left: 20px;
+  line-height: 24px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #5b5b5b;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+/*Custom Select*/
+
+.form-group .ui-selectmenu-button.ui-button {
+  width: 100%;
+  font-size: 15px;
+  font-weight: 400;
+  height: 62px;
+  padding: 15px 20px;
+  line-height: 30px;
+  font-family: "Poppins", sans-serif;
+  color: #191919;
+  border-radius: 0;
+  background-color: #ffffff;
+  border: 1px solid rgba(112, 112, 112, 0.3);
+}
+
+.form-group .ui-button .ui-icon {
+  background: none;
+  position: relative;
+  top: 6px;
+  right: 0px;
+  width: 22px;
+  text-indent: 0px;
+  color: #999999;
+}
+
+.form-group .ui-button .ui-icon:before {
+  font-family: "Font Awesome 6 Pro";
+  content: "\f107";
+  position: absolute;
+  right: 0px;
+  top: 0px !important;
+  width: 24px;
+  height: 20px;
+  display: block;
+  color: #191919;
+  line-height: 20px;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  transition: all 300ms linear;
+  z-index: 5;
+}
+
+.form-group .ui-selectmenu-button-open .ui-icon:before {
+  transform: rotate(180deg);
+}
+
+.ui-selectmenu-menu {
+  width: auto;
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 9999;
+}
+
+.ui-widget.ui-widget-content {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  font-family: "Open Sans", sans-serif;
+  border-radius: 0;
+  padding: 0 0;
+}
+
+.ui-menu .ui-menu-item {
+  font-size: 15px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.ui-menu .ui-menu-item:last-child {
+  border: none;
+}
+
+.ui-menu .ui-menu-item-wrapper {
+  position: relative;
+  display: block;
+  padding: 8px 20px !important;
+  background: none;
+  color: #191919;
+  font-size: 15px;
+  line-height: 24px;
+  -webkit-transition: all 300ms ease;
+  -ms-transition: all 300ms ease;
+  -o-transition: all 300ms ease;
+  -moz-transition: all 300ms ease;
+  transition: all 300ms ease;
+}
+
+.ui-menu .ui-menu-item-wrapper:hover,
+.ui-menu .ui-menu-item-wrapper.ui-state-active,
+.ui-state-active,
+.ui-widget-content .ui-state-active {
+  background: #e0e0e0;
+  color: #000000;
+  font-weight: 400;
+  border: none;
+  border-bottom-color: 1px solid rgba(0, 0, 0, 0);
+  margin: 0;
+}
+
+::placeholder {
+  color: #2f1313;
+}
+.inner-form-c h2 {
+  color: #051b24 !important;
+}

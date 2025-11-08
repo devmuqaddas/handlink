@@ -1,0 +1,240 @@
+:root {
+    --color-primary: #006655;
+    --color-secondary: #051b24;
+    --color-text: #051b24;
+    --color-white: #ffffff;
+    --color-black: #000;
+    --color-heading: #202d3b;
+    --color-sub-title: #00B098;
+    --color-pri-accent: #00B098;
+    --color-sec-accent: #00B098;
+    --color-haeder: #243339;
+    --color-f-border: #cbcbcb;
+    --color-f-input: #2f1313;
+  }
+
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+@font-face {
+    font-family: "Foco-regular";
+    src: url("../fonts/Foco-regular/FOCO.TTF") format("ttf"),
+        url("../fonts/Foco-regular/FOCO.eot format")format("eot"),
+        url("../fonts/Foco-regular/FOCO.svg") format("svg"),
+        url("../fonts/Foco-regular/FOCO.woff") format("woff"),
+        url("../fonts/Foco-regular/FOCO.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Foco-bold";
+    src: url("../fonts/foco-bold/FOCOBOLD.TTF") format("ttf"),
+        url("../fonts/foco-bold/FOCOBOLD.otf") format("otf"),
+        url("../fonts/foco-bold/FOCOBOLD.eot") format("eot"),
+        url("../fonts/foco-bold/FOCOBOLD.svg") format("svg"),
+        url("../fonts/foco-bold/FOCOBOLD.woff") format("woff"),
+        url("../fonts/foco-bold/FOCOBOLD.woff2") format("woff2");
+}
+
+/*** 
+
+====================================================================
+	Contact Css
+====================================================================
+
+***/
+
+.contact-banner {
+    background-color: var(--color-haeder);
+    padding: 190px 0px 70px;
+}
+
+.contact-banner h2,
+.contact-banner h3 {
+    color: var(--color-white);
+}
+
+.contact-banner h3 {
+    font-weight: 300;
+    font-family: "Roboto", sans-serif;
+}
+
+.row-info-c {
+    display: flex;
+    column-gap: 3.5rem;
+    margin-top: 70px;
+    flex-wrap: wrap;
+    row-gap: 15px;
+}
+
+.contact-banner h3 a {
+    color: var(--color-sec-accent);
+}
+
+.contact-banner h2::after,
+.inner-form-c h2::after {
+    background: var(--color-primary);
+    top: 10px;
+    content: "";
+    display: block;
+    height: 2px;
+    position: relative;
+    left: 0;
+    width: 468px;
+    z-index: 1 !important;
+}
+
+.contact-banner h2 {
+    margin-bottom: 25px;
+}
+
+.contact-form {
+    background-image: url('../images/contact-form-img.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 150px !important;
+    padding-bottom: 170px !important;
+}
+
+.inner-form-c {
+    background: #fff !important;
+    box-shadow: 0 0px 15px rgba(0, 0, 0, .2) !important;
+    border-bottom: 12px solid var(--color-sec-accent);
+    padding: 60px 55px 56px 75px !important;
+    max-width: 1444px;
+    margin: auto;
+}
+.row-form-input {
+    display: flex;
+    gap: 2%;
+    flex-wrap: wrap;
+}
+.col-input-f {
+    width: 49%;
+    margin-top: 16px;
+}
+.col-input-f input{
+    text-transform: capitalize !important;
+}
+textarea.textarea.medium {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+.field-checkbox {
+    display: flex;
+    gap: 16px;
+    margin-top: 8px;
+}
+label#label-ceck {
+    font-family: "Roboto", sans-serif;
+    line-height: 26px;
+    font-weight: 300;
+    font-size: 18px;
+}
+input[type="checkbox"] {
+    height: 20px;
+    width: 20px;
+}
+.gchoice-q {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+.submit-btn{
+    margin-top: 47px;
+}
+.submit-btn input {
+    font-size: 16px;
+    line-height: 1.2!important;
+    font-weight: 500;
+    font-style: normal;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-radius: 0;
+    padding: 1.1em 3.4em;
+    background: #00a4a8;
+    border-color: transparent;
+    color: #ffffff!important;
+    transition: .3s;
+}
+.submit-btn input:hover{
+    background-color: var(--color-primary);
+    
+}
+
+.thermow h3{
+line-height: 42px;
+}
+.serv-titleR h3::after {
+    background: var(--color-primary);
+    top: 20px;
+    content: "";
+    display: block;
+    height: 2px;
+    position: relative;
+    left: 0;
+    width: 100%;
+    z-index: 1!important;
+}
+.serv-titleR h3 {
+    max-width: 876px;
+    margin: auto;
+}
+.serv-titleR {
+    text-align: center;
+    margin-bottom: 90px;
+}
+section.advantages {
+    margin-top: 110px;
+}
+.col-ad{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.col-ad .accordian-box{
+    background-color: #283b42;
+}
+.col-ad .accordian-box h2::after {
+    width: 298px;
+}
+.col-ad .accordian-box {
+    padding: 121px 115px 117px 100px!important;
+}
+.col-ad .accordion {
+    border-bottom: 0px !important;
+    padding-left: 42px;
+}
+.col-ad .accordian-box h2 {
+    margin-bottom: 31px;
+}
+.col-ad .accordion:after {
+    left: 0px;
+}
+.col-ad .accordion:after {
+    background-image: url('../images/icon-plus-orange.png');
+    width: 21px;
+    height: 21px;
+    top: 36%;
+    filter: brightness(0) saturate(100%) invert(48%) sepia(94%) saturate(486%) hue-rotate(124deg) brightness(91%) contrast(102%);
+}
+.col-ad .panel p {
+    font-size: 18px!important;
+    line-height: 23px !important;
+    padding: 0px 66px 0px 40px !important;
+}
+
+
+
+section.key-expertise.hand-therapy {
+    padding-top: 535px;
+    margin-top: -395px;
+}
+section.key-expertise.hand-therapy .theme-btn a {
+    padding: 16.1px 31.4px !important;
+    min-width: 156px;
+    background-color: var(--color-sec-accent);
+}
+section.key-expertise.hand-therapy .theme-btn a:hover{
+    background-color: #e47736;
+}

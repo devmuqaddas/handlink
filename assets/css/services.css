@@ -1,0 +1,131 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+@font-face {
+  font-family: "Foco-regular";
+  src: url("../fonts/Foco-regular/FOCO.TTF") format("ttf"), url("../fonts/Foco-regular/FOCO.eot format") format("eot"), url("../fonts/Foco-regular/FOCO.svg") format("svg"), url("../fonts/Foco-regular/FOCO.woff") format("woff"), url("../fonts/Foco-regular/FOCO.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Foco-bold";
+  src: url("../fonts/foco-bold/FOCOBOLD.TTF") format("ttf"), url("../fonts/foco-bold/FOCOBOLD.otf") format("otf"), url("../fonts/foco-bold/FOCOBOLD.eot") format("eot"), url("../fonts/foco-bold/FOCOBOLD.svg") format("svg"), url("../fonts/foco-bold/FOCOBOLD.woff") format("woff"), url("../fonts/foco-bold/FOCOBOLD.woff2") format("woff2");
+}
+
+:root {
+  --color-primary: #006655;
+  --color-secondary: #051b24;
+  --color-text: #051b24;
+  --color-white: #ffffff;
+  --color-black: #000;
+  --color-heading: #202d3b;
+  --color-sub-title: #00b098;
+  --color-pri-accent: #00b098;
+  --color-sec-accent: #00b098;
+  --color-haeder: #243339;
+  --color-f-border: #cbcbcb;
+  --color-f-input: #2f1313;
+}
+
+.service-row {
+  padding-top: 277px;
+  padding-bottom: 125px;
+}
+.services::after {
+  content: "";
+  background: url(../images/Group\ 1.svg) no-repeat;
+  background-position: center;
+  position: absolute;
+  background-size: contain;
+  top: 438px;
+  right: -57px;
+  height: 835px;
+  width: 588px;
+  opacity: 0.3;
+  z-index: -1;
+}
+.services-img {
+  float: right;
+  margin-right: 55px;
+}
+
+.ser-left-h h2 {
+  font-family: "Foco-regular";
+  position: relative;
+}
+
+.ser-left-h h2::after {
+  content: "";
+  background-color: var(--color-primary);
+  top: 8px;
+  height: 2px;
+  left: 0;
+  top: 70px;
+  width: 240px;
+  position: absolute;
+}
+
+.service-list ul li {
+  list-style: disc;
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 26px;
+  margin-bottom: 10px;
+  color: var(--color-text);
+}
+
+.service-list ul {
+  padding-left: 20px;
+  margin-top: 40px;
+}
+
+.services-img img {
+  height: 100%;
+  width: 633px;
+}
+
+.serv-left-main {
+  padding-left: 100px;
+  padding-right: 60px;
+}
+.clear-fix::after {
+  clear: both;
+  display: none;
+}
+
+@media only screen and (max-width: 992px) {
+  .serv-left-main {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .services-img {
+    padding: 0px 0px 40px 0px;
+  }
+  .serv-left-main {
+    padding: 0px;
+  }
+  .ser-left-h h2::after {
+    top: 50px;
+  }
+  .service-row {
+    padding-top: 150px;
+    padding-bottom: 50px;
+  }
+  .service-row {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .service-list ul {
+    padding-left: 0;
+    margin-top: 40px;
+  }
+
+  .services-img {
+    float: right;
+    margin-right: 0px;
+    padding: 0px 40px;
+  }
+}

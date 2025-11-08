@@ -1,0 +1,362 @@
+@media(max-width: 1643px) {
+    .header .menu>ul>li>a {
+        font-size: 16px;
+    }
+
+    .header .menu>ul>li {
+      margin-left: 15px;
+      margin-right: 15px;
+  }
+}
+
+@media(max-width: 1510px) {
+    .header .item-center {
+        flex: 0 0 65%;
+    }
+
+    .header-btn {
+        flex: 0 0 15%;
+    }
+
+    .header .menu>ul>li {
+        margin-left: 14px;
+        margin-right: 14px;
+    }
+}
+@media(max-width: 1300px) {
+    .col-ad .panel p {
+        padding: 0px 0px 0px 40px !important;
+    }
+    .accordian-box {
+        padding: 50px!important;
+    }
+      .row-service-box {
+        row-gap: 50px;
+    }
+      .col-service-b {
+        width: 46.9%;
+    }
+      .foco-right-col {
+        padding-right: 80px !important;
+      }
+      .about_text_column p {
+        font-size: 16px;
+      }
+      .heading-h2 h2 {
+        font-size: 35px;
+        line-height: 40px;
+      }
+      .foco-left-col {
+        margin-right: 30px !important;
+      }
+    
+      .neurological-heading p {
+        font-family: "Roboto";
+        font-weight: 300;
+        font-size: 186x;
+        line-height: 26px;
+      }
+      .owl-carousel .item {
+        padding-inline: 36px;
+      }
+      .neurological-heading p {
+        font-size: 16px;
+      }
+      .neurological-heading h3 {
+        font-size: 24px;
+      }
+      .key-expertise-owl-carousale span,
+      .key-expertise-owl-carousale span a {
+        line-height: 20px;
+        font-size: 16px;
+      }
+      .form-h3 h2 {
+        font-size: 35px;
+      }
+      .form-h3 h2::after {
+        height: 2px;
+      }
+      .about-active-link-had {
+        padding-inline: 0px;
+      }
+      .col-ad .accordian-box {
+        padding: 50px 50px 50px 50px!important;
+    }
+}
+@media screen and (max-width: 900px) {
+    .row-ad .col-ad:nth-child(1) {
+        height: 430px;
+    }
+ .col-ad {
+        width: 100%;
+    }
+   
+    .row-faq .col-faq:nth-child(1){
+      order: 2;
+    } 
+    .row-faq .col-faq:nth-child(2) {
+      order: 1;
+      height: 500px;
+  }
+    .col-faq {
+      width: 100%;
+  }
+    .col-service-b {
+      width: 100%;
+  }
+    .inner-footer-content {
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+    }
+    .footer-logo {
+      width: 100%;
+      text-align: center;
+    }
+    .footer-menu {
+      width: 100%;
+      text-align: center;
+      margin-top: 35px;
+    }
+    .footer-contact-info {
+      width: 100%;
+      text-align: center;
+      margin-top: 35px;
+    }
+    .footer-btm-para p {
+      text-align: center;
+    }
+    .footer-social-icons ul {
+      margin-left: 19%;
+    }
+  }
+@media(max-width: 767px) {
+    section.key-expertise.hand-therapy {
+        padding-top: 442px;
+        margin-top: -395px;
+    }
+    .serv-left-main {
+     padding: 0px;
+    }
+    .services-img {
+        padding: 0px 0px 40px 0px;
+    }
+    .services-img img{
+        width: 100%;
+    }
+    .service-row {
+        padding-top: 170px;
+        padding-bottom: 50px;
+    }
+    .about-active-link-had {
+        padding-top: 150px !important;
+    }
+    .cstm-pad {
+        padding-right: 0px !important;
+    }
+    .faqs-sec {
+      padding-top: 60px;
+      position: relative;
+      padding-bottom: 60px;
+    }
+    .header {
+        padding: 20px 0px;
+    }
+
+    .logo a img {
+        width: 220px;
+    }
+    .header.scrolled .logo a img {
+        width: 200px;
+    }
+    .header.scrolled {
+        padding: 13px 0px;
+    }
+    .row-ftr .col-ftr:nth-child(1) {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+    .terms-row ul {
+        justify-content: center;
+    }
+    .terms-row ul {
+        justify-content: center;
+        margin: 30px 0px 0px;
+    }
+    .ftr-logo img {
+        width: 85%;
+    }
+}
+@media screen and (max-width: 700px) {
+    .section-handlink-form {
+    padding: 60px 0px;
+    }
+    .ser-left-h h2::after {
+        top: 50px;
+    }
+    .about-active-link-had .row {
+      flex-wrap: wrap !important;
+    }
+    .foco-left-col {
+      width: 100% !important;
+      padding-inline: 0 !important;
+      margin-bottom: 16.5px;
+    }
+    .foco-right-col {
+      width: 100% !important;
+      margin-left: 0 !important;
+      padding-right: 0px !important;
+    }
+    #cstm-margin span {
+      margin-top: 60px;
+    }
+    .key-expertise-owl-carousale span,
+    .key-expertise-owl-carousale span a {
+      margin-top: 0;
+      font-size: 16px;
+      line-height: 22px !important;
+      margin-bottom: 0px;
+      display: inline-block;
+    }
+    .key-expertise-owl-carousale .theme-btn {
+      margin-top: 35px;
+    }
+    .inner-hanlink-form {
+      text-align: center;
+    }
+    .about-active-link-had {
+      padding-bottom: 10px !important;
+    }
+    /* footer  */
+    .footer-social-icons ul {
+      margin-left: 5%;
+    }
+  }
+
+@media(max-width: 667px) {
+    .key-expertise h2 {
+        margin-bottom: 50px;
+    }
+    .inner-form-flex-f-1, .inner-form-flex-f-2 {
+      flex-wrap: wrap;
+      }
+    .inner-hanlink-form form input {
+        width: 100% !important;
+      }
+    .header-btn {
+        display: none;
+    }
+
+    .header-item.item-right {
+        width: 17%;
+    }
+
+    .header .item-left {
+        flex: 0 0 66%;
+        padding: 0px;
+    }
+    .contact-banner h2::after, .inner-form-c h2::after {
+        width: 245px;
+    }
+    .col-input-f {
+        width: 100%;
+    }
+    .contact-form {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+    h2 {
+        font-size: 35px;
+        line-height: 43px;
+    }
+    h3 {
+        font-size: 25px;
+        line-height: 30px;
+    }
+    .contact-banner {
+        background-color: var(--color-haeder);
+        padding: 139px 0px 61px;
+    }
+    .row-info-c {
+        margin-top: 40px;
+    }
+    .row-info-c {
+        row-gap: 0px;
+    }
+}
+@media(max-width: 500px) {
+    .col-ad .accordian-box {
+        padding: 50px 20px !important;
+    }
+    .serv-titleR {
+        margin-bottom: 50px;
+    }
+    .row-ftr .col-ftr:nth-child(2) {
+        max-width: 200px;
+        margin-bottom: 40px;
+    }
+}
+@media(max-width: 480px) {
+    .inner-form-c {
+        padding: 45px 20px 35px 20px !important;
+    }
+    .terms-row li:before {
+        display: none;
+          }
+}
+@media screen and (max-width: 425px) {
+    .col-ad .accordion:after {
+        width: 16px;
+        height: 16px;
+        top: 35%;
+    }
+    .col-ad .accordion {
+        padding: 9px 0px 10px 38px!important;
+    }
+    .col-ad .accordian-box h2::after {
+        width: 208px;
+    }
+    .row-ad .col-ad:nth-child(1) {
+        height: 330px;
+    }
+    .accordian-box {
+      padding: 30px 20px!important;
+  }
+    .inner-hanlink-form {
+      width: 100%;
+      border-bottom-width: 12px;
+      border-color: var(--color-sec-accent);
+      border-bottom-style: solid;
+      padding: 50px 30px;
+      background: #fff;
+      box-shadow: 0 0px 15px rgba(0, 0, 0, 0.2);
+    }
+ 
+    /* .inner-form-flex-f-1 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      flex-direction: column;
+    }
+    .inner-form-flex-f-2 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      margin-top: 16px;
+      flex-direction: column;
+    } */
+    .key-expertise h2::after {
+      left: 0;
+      width: 100%;
+      height: 2px;
+    }
+    .neurological-heading p {
+      display: none;
+    }
+    .owl-carousel .item {
+      height: 186px;
+    }
+  }
+  
